@@ -11,9 +11,17 @@ Journal Publications
 ------
 
 <div class="pub_container">
+     <div class="column-image"><img class="pub_image" src="../images/bioset_.png" alt="BioSET"></div>
+     <div class="column-text">
+          <div><b>BioSET: Interactive Visual Analysis of Biomarker Co-localization in Large Multi-Volume Tissue Data. To be published at IEEE Transaction on Visualization and Computer Graphics 2027</b></div>
+          <div>Kalsi, Chahat; Fathollahian, Hossein; Reichmann, Luca; Gaupp, Sophia; Shen, Yuancheng; Shabanova, Aleksandra; Junquera, Ada; Szabo, Angela; Rodríguez, Alfredo; Vallius, Tuulia; Rogava, Meri; Marai, G. Elisabeta; Krone, Michael; Boorboor, Saeed; <b>Krueger, Robert</b>.</div>
+          <div><a href="" target="_blank"><u>link will be added soon.</u></a></div>
+          </div></div>
+
+<div class="pub_container">
      <div class="column-image"><img class="pub_image" src="../images/PaintCoPilot.png" alt="PaintCoPilot"></div>
      <div class="column-text">
-          <div><b>PaintCopilot: Modeling Painting as Autonomous Artistic Continuation. NeurIPS Create AI track</div>
+          <div><b>PaintCopilot: Modeling Painting as Autonomous Artistic Continuation. NeurIPS Create AI track</b></div>
           <div>Wen, Yunge; Wang, Yaluo; Shen, Yuancheng; <b>Krueger, Robert</b>; Liang, Paul Pu.</div>
           <div><a href="https://openreview.net/forum?id=UHbGK6aRSk" target="_blank"><u>DOI: arXiv:2605.20941</u></a></div>
           </div></div>
