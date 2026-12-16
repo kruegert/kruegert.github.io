@@ -15,7 +15,7 @@ Latest News
 ======
 
 <span style="color:grey">Dec 2026</span><br/>
-<span style="font-size: 14px">Our paper BioSET: Interactive Visual Analysis of Biomarker Co-localization in Large Multi-Volume Tissue Data got accepted as TVCG Journal publication (Transactions on Visualization and Computer Graphics). We will present the work at PacificVis 2027./</span>
+<span style="font-size: 14px">Our paper BioSET: Interactive Visual Analysis of Biomarker Co-localization in Large Multi-Volume Tissue Data got accepted as TVCG Journal publication (Transactions on Visualization and Computer Graphics). We will present the work at PacificVis 2027.</span>
 
 <span style="color:grey">Nov 2026</span><br/>
 <span style="font-size: 14px">We plan to accept 1 PhD student, with a start in Fall 2027. Topics focus on visual analytics, scientific visualization, imaging data analysis, and explainable/interpretable AI. If you are interested please reach out to me via E-mail. You also need to officially apply to the: [NYU Computer Science PhD Program](https://cs.nyu.edu/dynamic/phd/admissions). Deadline is Dec 12, 2026./</span>
