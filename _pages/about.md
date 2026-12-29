@@ -15,6 +15,9 @@ Latest News
 ======
 
 <span style="color:grey">Dec 2026</span><br/>
+<span style="font-size: 14px">I'm happy to announce that our group got approved as an Associate Member of the NIH NCI Human Tumor Atlas Network (HTAN). We are looking forward to working together on data analytics challenges for cutting-edge cancer research.</span>
+
+<span style="color:grey">Dec 2026</span><br/>
 <span style="font-size: 14px">Our paper "BioSET: Interactive Visual Analysis of Biomarker Co-localization in Large Multi-Volume Tissue Data" got accepted as TVCG Journal publication (Transactions on Visualization and Computer Graphics). We will present the work at Pacific Vis 2027, Busan, South Korea.</span>
 
 <span style="color:grey">Nov 2026</span><br/>
